@@ -45,7 +45,7 @@ Paste that into a new Dockge stack (or `docker compose up -d`), change `ADMIN_PA
 
 The first start loads a made-up demo league so there's something to look at. Set `SEED=false` to start empty, or delete the demo season under Admin, Seasons and backup once your own league is in.
 
-The image is built by GitHub Actions on every push to main and published to `ghcr.io/nathanapples/fml` for amd64 and arm64.
+The image is built by GitHub Actions on every push to main and published to `ghcr.io/nathanapples/fml` for amd64 and arm64. `:latest` follows main; to stay on a release, use its version instead, like `ghcr.io/nathanapples/fml:1.0` (the newest 1.0.x) or `:1.0.0`. What changed in each release is in [CHANGELOG.md](CHANGELOG.md) and on the [Releases](https://github.com/nathanapples/FML/releases) page.
 
 ### Environment variables
 
